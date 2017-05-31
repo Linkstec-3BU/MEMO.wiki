@@ -1,0 +1,2 @@
+==环境做成==
+#[https://bitnami.com/download/files/stacks/redmine/3.3.3-0/bitnami-redmine-3.3.3-0-windows-installer.exe  bitnami-redmine]
