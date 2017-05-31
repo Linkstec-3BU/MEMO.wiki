@@ -1,2 +1,3 @@
 ==环境做成==
-#[https://bitnami.com/download/files/stacks/redmine/3.3.3-0/bitnami-redmine-3.3.3-0-windows-installer.exe  bitnami-redmine]
+#[https://bitnami.com/download/files/stacks/redmine/3.3.3-0/bitnami-redmine-3.3.3-0-windows-installer.exe  bitnami-redmine]Windows版下载和安装
+#[https://downloads.bitnami.com/files/stacks/redmine/3.3.3-0/bitnami-redmine-3.3.3-0-linux-ubuntu-14.04-x86_64.ova  bitnami-redmine]虚拟机用文件下载
